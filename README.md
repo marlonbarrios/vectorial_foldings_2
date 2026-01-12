@@ -1,5 +1,7 @@
-# Vectorial Linearity and the Improvising Mind  
-## Poetics, Large Language Models, Choreographic Thinking, and Morphological Form
+# Vectorial Foldings and the Improvising Mind  
+## Poetics, Large Language Models, Choreographic Thinking, and the Emergence of Form
+
+by Marlon Barrios Solano
 
 ## Introduction
 
@@ -9,7 +11,6 @@ William Carlos Williams famously asserted that “unless there is a new mind the
 
 By integrating poetics, AI architectures, choreographic systems, and biological modeling, this essay argues that creativity and cognition—human and artificial alike—can be understood as **vectorial improvisations**: sequential traversals through structured spaces of possibility in which form emerges through movement rather than predefinition.
 
----
 
 ## The Line as Thought: William Carlos Williams and Poetic Cognition
 
